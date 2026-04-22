@@ -1,0 +1,13 @@
+﻿{
+  "name": "claudeverstradingview",
+  "version": "1.0.0",
+  "description": "Connecter TradingView a Claude Code via MCP et CDP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.0",
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}

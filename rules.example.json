@@ -1,0 +1,14 @@
+﻿{
+  "watchlist": ["XAUUSD", "BTCUSD"],
+  "bias": {
+    "timeframes": ["M2", "M5", "M15", "H1"],
+    "ote_range": [0.62, 0.703],
+    "sl_pips_min": 35,
+    "sl_pips_max": 100
+  },
+  "risk": {
+    "max_rr": 5,
+    "min_rr": 2,
+    "conviction_threshold": 6
+  }
+}
